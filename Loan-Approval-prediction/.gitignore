@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+venv/
+env/
+.vscode/
+Thumbs.db
+.streamlit/
+# loan_model.pkl
